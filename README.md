@@ -7,10 +7,10 @@ An interactive Power BI report that tracks donations, donors and campaign progre
 ## Screenshots
 
 ### Page 1: Fundraising Overview
-![Fundraising Overview](screenshots/fundraising-overview.png)
+![Fundraising Overview](fundraising-overview.png)
 
 ### Page 2: Campaign Contributions by City
-![Campaign & Donor Analysis](screenshots/campaign-donor-analysis.png)
+![Campaign & Donor Analysis](campaign-donor-analysis.png)
 
 ## What the report shows
 
