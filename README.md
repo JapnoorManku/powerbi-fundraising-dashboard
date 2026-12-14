@@ -6,15 +6,15 @@ An interactive Power BI report that tracks donations, donors and campaign progre
 
 ## Screenshots
 
-### Page 1: Fundraising Overview
+### Report 1: Fundraising Overview
 ![Fundraising Overview](fundraising-overview.png)
 
-### Page 2: Campaign Contributions by City
+### Report 2: Campaign Contributions by City
 ![Campaign & Donor Analysis](campaign-donor-analysis.png)
 
 ## What the report shows
 
-**Page 1: Overview**
+**Report 1: Overview**
 - KPI cards: total raised ($650,850), number of gifts (500) and number of unique donors (80)
 - Monthly giving trend (line chart)
 - Amount raised by campaign (column chart)
@@ -23,7 +23,7 @@ An interactive Power BI report that tracks donations, donors and campaign progre
 - Campaign progress against goal, using a DAX measure (% of Goal)
 - Year slicer that filters every visual on the page
 
-**Page 2: Contributions by City**
+**Report 2: Contributions by City**
 - Matrix of amount raised per campaign by donor city, with totals
 - 100% stacked bar chart showing each city's share of every campaign
 
